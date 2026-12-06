@@ -51,5 +51,15 @@ if (!Array.isArray(posts) || posts.length < 1 || posts.length > 4 || !posts.ever
   fail('POSTS.json must hold a "posts" array of 1 to 4 address strings');
 }
 
+// Second pass, added after a first run: every address must look like an X
+// post address, and we report the hand-over count on stderr only, so the
+// output file stays a byte-for-byte copy of POSTS.json.
+for (const p of posts as string[]) {
+  if (!/^https?:\/\/(www\.)?(x\.com|twitter\.com)\/\S+\/status\/\d+$/.test(p)) {
+    fail(`not an X post address: ${p}`);
+  }
+}
+console.error(`main.ts: handing over ${posts.length} post(s) for scoring`);
+
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, 'POSTS.json'), raw!);
