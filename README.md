@@ -1,3 +1,7 @@
+[![make.fun · boost-x-daily-20261205-0800](https://make.fun/badge/boost-x-daily-20261205-0800.svg)](https://make.fun/bounty/boost-x-daily-20261205-0800?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261205-0800)
+[![rank](https://make.fun/badge/boost-x-daily-20261205-0800/enisaishere-hue/makefun-boost-x-daily-20261205-0800/rank.svg)](https://make.fun/bounty/boost-x-daily-20261205-0800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261205-0800)
+[![reward](https://make.fun/badge/boost-x-daily-20261205-0800/enisaishere-hue/makefun-boost-x-daily-20261205-0800/reward.svg)](https://make.fun/bounty/boost-x-daily-20261205-0800?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261205-0800)
+
 # Boost make.fun's newest posts on X — 5 Dec 2026 edition
 
 Entry for the make.fun bounty **"Boost make.fun's newest posts on X"**
